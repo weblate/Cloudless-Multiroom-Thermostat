@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **What's missing** ([#311](https://github.com/BarBaar44/Cloudless-Multiroom-Thermostat/issues/311)). Repairs that say what a missing or quiet piece costs, instead of asking for everything up front: no outdoor temperature or no burner flame sensor while the learning features are on (pick the sensor right in the repair), and a room temperature sensor or TRV that hasn't reported for 6 hours. Nothing is changed by itself. See [What's missing](docs/troubleshooting.md#whats-missing).
+
 ## 2.2.2
 
 See what your boiler did, and share your learning data in one click: a Boiler view in the card, and an export button that prepares the file and the issue for you.
