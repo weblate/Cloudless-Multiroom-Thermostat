@@ -183,6 +183,8 @@ def _adjustments(ctl: HeatingController, room: Room) -> list[str]:
             out.append("overshoot_buffer")
     if not room.drives:
         out.append("heats_along")
+    if ctl.early_stop(room.room_id):
+        out.append("early_stop")
     if ctl.exercise.room_id == room.room_id:
         out.append("valve_exercise")
     if ctl.valve_guard.stopped and ctl.is_heating(room):
